@@ -48,7 +48,7 @@ Links to other `.md` files open in Mote; web links open in your default browser.
 No SDK or Visual Studio needed. The C# compiler that comes with Windows is enough:
 
 ```powershell
-git clone https://github.com/nihat3371/mote
+git clone https://github.com/aedeann/mote
 cd mote
 .\build.ps1
 ```
@@ -65,7 +65,7 @@ Kept small on purpose:
 
 ## Family
 
-Small, fast, calm Windows tools: Mote · [Glint](https://github.com/nihat3371/glint) (ask Claude about your screen) · [Prism](https://github.com/nihat3371/prism) (batch image converter) · [Snip](https://github.com/nihat3371/snip) (screenshot to clipboard).
+Small, fast, calm Windows tools: Mote · [Glint](https://github.com/aedeann/glint) (ask Claude about your screen) · [Prism](https://github.com/aedeann/prism) (batch image converter) · [Snip](https://github.com/aedeann/snip) (screenshot to clipboard).
 
 ## License
 
